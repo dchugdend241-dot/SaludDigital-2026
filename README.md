@@ -1,4 +1,4 @@
-contenido = """# SaludDigital_2026
+# SaludDigital_2026
 
 ## 1. Descripción del proyecto
 
